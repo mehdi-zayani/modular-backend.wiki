@@ -1,4 +1,3 @@
-# Home
 
 Welcome to the **Project Wiki** – comprehensive documentation for the Modular Backend API.
 
